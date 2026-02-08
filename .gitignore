@@ -1,0 +1,26 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE (optional - .vscode is kept for launch/tasks)
+.idea/
+.vs/
+*.rsuser
+
+# Build / .NET
+**/bin/
+**/obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+*.log
+
+# SQLite DB files (local data)
+*.sqlite
+*.sqlite3
+
+# User secrets
+**/secrets.json

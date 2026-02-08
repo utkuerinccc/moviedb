@@ -1,0 +1,25 @@
+# Build
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+*.log
+*.sqlite
+*.sqlite3
+
+# IDE
+.idea/
+.vs/
+*.rsuser
+.vscode/
+
+# User secrets
+secrets.json
+
+# OS
+.DS_Store
+Thumbs.db

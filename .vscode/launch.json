@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch MovieDB.Api (Debug)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/backend/MovieDB.Api/bin/Debug/net10.0/MovieDB.Api.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/backend/MovieDB.Api",
+      "stopAtEntry": false,
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Launch MovieDB.Api (Debug - No Build)",
+      "type": "coreclr",
+      "request": "launch",
+      "program": "${workspaceFolder}/backend/MovieDB.Api/bin/Debug/net10.0/MovieDB.Api.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/backend/MovieDB.Api",
+      "stopAtEntry": false,
+      "console": "integratedTerminal"
+    }
+  ]
+}
